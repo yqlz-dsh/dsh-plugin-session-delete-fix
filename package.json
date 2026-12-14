@@ -1,16 +1,16 @@
 ﻿{
   "name": "dsh-plugin-session-delete-fix",
   "version": "0.2.1",
-  "description": "Delete sessions and workspaces permanently from DeepSeek Harness: a Delete session action on every session row and a Delete workspace and sessions action on every workspace",
+  "description": "Permanently delete sessions and workspaces from DeepSeek Harness; fork of gabrielbav/dsh-plugin-session-delete (MIT) with a fix so sessions used since DSH started can be deleted without restarting DSH",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gabrielbav/dsh-workspace.git",
+    "url": "git+https://github.com/yqlz-dsh/dsh-plugin-session-delete-fix.git",
     "directory": "Plugins/dsh-plugin-session-delete"
   },
-  "homepage": "https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-session-delete#readme",
+  "homepage": "https://github.com/yqlz-dsh/dsh-plugin-session-delete-fix#readme",
   "bugs": {
-    "url": "https://github.com/gabrielbav/dsh-workspace/issues"
+    "url": "https://github.com/yqlz-dsh/dsh-plugin-session-delete-fix/issues"
   },
   "keywords": [
     "deepseek-harness",
