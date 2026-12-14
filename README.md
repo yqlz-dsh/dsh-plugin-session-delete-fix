@@ -1,5 +1,8 @@
-# Session delete for DeepSeek Harness
+# Session delete for DeepSeek Harness（修复版 0.2.1）
 
+> **来源说明 / Attribution**
+> 本仓库是 [gabrielbav/dsh-plugin-session-delete](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-session-delete) 的分支，原作者 gabrielbav，MIT 许可（见 [LICENSE](LICENSE)，版权归原作者所有）。
+> 本分支的唯一改动：在 DSH 启动后用过的空闲会话，删除前直接调用 `ctx.agents.dispose(id)` 卸载，不再等待上游的 `releaseAgent`，因此**无需重启 DSH 即可删除**。详见 [CHANGELOG.zh.md](CHANGELOG.zh.md)。
 DeepSeek Harness can archive sessions but not delete them, and deleting a workspace moves its sessions to "Ungrouped". This plugin adds permanent deletion:
 
 - **Delete session**: a trash button next to the archive button when you hover a session row, and a **Delete session** item in the session's "..." menu.
